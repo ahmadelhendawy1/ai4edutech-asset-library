@@ -1,23 +1,8 @@
----
-license: cc-by-4.0
-pretty_name: AI4EduTech Asset Library
-language:
-- ar
-- en
-tags:
-- education
-- animation
-- characters
-- cartoon
-- arabic
-- egypt
-- video-generation
-- motion-graphics
-size_categories:
-- 1K<n<10K
----
-
 # AI4EduTech Asset Library
+
+**Made by Ahmad Elhendawy · [AI4EduTech.com](https://ai4edutech.com)** · License: CC BY 4.0 · Mirror: [Hugging Face](https://huggingface.co/datasets/Ahmadelhendawy/ai4edutech-asset-library)
+
+Direct file links: `https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/<path>`. The links inside `index.json` point to the Hugging Face mirror; the same path works on both.
 
 Ready-made pictures for building lesson videos for Egyptian and Arab classrooms: characters in many poses and styles, objects, backgrounds, flags and motion helpers. They're made so an AI agent can **assemble** a video, either as code-based motion graphics (HTML/CSS/JS) or as a real 3D cartoon with Google Flow / Veo, without having to invent its own pictures.
 
