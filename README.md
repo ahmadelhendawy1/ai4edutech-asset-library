@@ -1,8 +1,8 @@
 # AI4EduTech Asset Library
 
-**Made by Ahmad Elhendawy · [AI4EduTech.com](https://ai4edutech.com)** · License: CC BY 4.0 · Mirror: [Hugging Face](https://huggingface.co/datasets/Ahmadelhendawy/ai4edutech-asset-library)
+**Made by Ahmad Elhendawy · [AI4EduTech.com](https://ai4edutech.com)** · License: CC BY 4.0
 
-Direct file links: `https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/<path>`. The links inside `index.json` point to the Hugging Face mirror; the same path works on both.
+Direct file links: `https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/<path>`.
 
 Ready-made pictures for building lesson videos for Egyptian and Arab classrooms: characters in many poses and styles, objects, backgrounds, flags and motion helpers. They're made so an AI agent can **assemble** a video, either as code-based motion graphics (HTML/CSS/JS) or as a real 3D cartoon with Google Flow / Veo, without having to invent its own pictures.
 
@@ -38,7 +38,7 @@ flags/flat/<code>.png   flags/wave/<code>.png
 ```
 
 Direct link to any file:
-`https://huggingface.co/datasets/Ahmadelhendawy/ai4edutech-asset-library/resolve/main/<path>`
+`https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/<path>`
 
 ## Characters
 
@@ -67,12 +67,18 @@ Styles available now: **3d** (master, all 12), **comic**, **watercolor**, **pape
 
 ## Downloading
 
-Use a free Hugging Face token and cache what you download. One picture is one request; the Hub limits each downloader, not the library.
+Download only the files a video needs, one by one, from the direct links, and cache them. Don't clone the whole repo (about 1.4 GB). The skill's `scripts/library.py` does this for you, and waits and retries if GitHub says "too many requests":
 
-```python
-from huggingface_hub import snapshot_download
-snapshot_download("Ahmadelhendawy/ai4edutech-asset-library", repo_type="dataset",
-                  allow_patterns=["index.json", "characters/3d/nour/*"])
+```bash
+python scripts/library.py fetch characters/3d/nour/wave.png objects/food/red-apple.png --out assets/
+python scripts/library.py fetch --storyboard storyboard.json --out assets/
+```
+
+If you really need a whole folder, use a sparse checkout:
+
+```bash
+git clone --filter=blob:none --no-checkout --depth 1 https://github.com/ahmadelhendawy1/ai4edutech-asset-library lib
+cd lib && git sparse-checkout set --no-cone index.json "characters/3d/nour/*" && git checkout main
 ```
 
 ## License
