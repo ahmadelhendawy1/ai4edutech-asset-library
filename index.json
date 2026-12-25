@@ -11,7 +11,7 @@
   "flags": 249,
   "hands": 15,
   "states": 43,
-  "mouths": 20,
+  "mouths": 15,
   "styles": 57,
   "motion_styles_by_visuals": {
    "none": 24,
@@ -3860,7 +3860,7 @@
    "ar": "ملك",
    "role": "girl pupil",
    "age": 8,
-   "prompt": "sweet 8-year-old Egyptian girl, white hijab, white long-sleeve blouse under a navy pinafore dress, white knee socks, black school shoes",
+   "prompt": "cheerful 8-year-old Egyptian girl, very dark brown wavy shoulder-length hair with a royal-blue headband, big bright brown eyes, royal-blue long-sleeved mid-calf school dress with a white round collar and small white buttons, white socks, black school shoes",
    "styles": {
     "3d": [
      {
@@ -3868,8 +3868,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/cheer.jpg",
       "size": [
-       675,
-       1075
+       668,
+       1126
       ],
       "name": "cheer",
       "tags": [
@@ -3884,8 +3884,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/clap.jpg",
       "size": [
-       340,
-       1090
+       450,
+       1131
       ],
       "name": "clap",
       "tags": [
@@ -3899,8 +3899,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/explain.jpg",
       "size": [
-       476,
-       1100
+       574,
+       1135
       ],
       "name": "explain",
       "tags": [
@@ -3915,8 +3915,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/face_ah.jpg",
       "size": [
-       766,
-       1105
+       862,
+       1140
       ],
       "name": "face_ah",
       "tags": [
@@ -3931,8 +3931,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/face_eyes_closed.jpg",
       "size": [
-       825,
-       1121
+       838,
+       1139
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -3947,8 +3947,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/face_smile.jpg",
       "size": [
-       780,
-       1116
+       810,
+       1150
       ],
       "name": "face_smile",
       "tags": [
@@ -3962,8 +3962,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/raise_hand.jpg",
       "size": [
-       430,
-       1098
+       441,
+       1127
       ],
       "name": "raise_hand",
       "tags": [
@@ -3977,8 +3977,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/surprise.jpg",
       "size": [
-       338,
-       1097
+       457,
+       1133
       ],
       "name": "surprise",
       "tags": [
@@ -3993,8 +3993,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/think.jpg",
       "size": [
-       352,
-       1091
+       442,
+       1140
       ],
       "name": "think",
       "tags": [
@@ -4009,8 +4009,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/wave.jpg",
       "size": [
-       437,
-       1092
+       456,
+       1142
       ],
       "name": "wave",
       "tags": [
@@ -4025,8 +4025,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/3d/malak/write.jpg",
       "size": [
-       390,
-       1093
+       437,
+       1142
       ],
       "name": "write",
       "tags": [
@@ -4042,8 +4042,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/cheer.jpg",
       "size": [
-       683,
-       1089
+       708,
+       1138
       ],
       "name": "cheer",
       "tags": [
@@ -4058,8 +4058,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/clap.jpg",
       "size": [
-       350,
-       1102
+       479,
+       1142
       ],
       "name": "clap",
       "tags": [
@@ -4073,8 +4073,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/explain.jpg",
       "size": [
-       482,
-       1103
+       603,
+       1142
       ],
       "name": "explain",
       "tags": [
@@ -4089,8 +4089,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/face_ah.jpg",
       "size": [
-       772,
-       1113
+       870,
+       1151
       ],
       "name": "face_ah",
       "tags": [
@@ -4105,8 +4105,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/face_eyes_closed.jpg",
       "size": [
-       827,
-       1127
+       854,
+       1152
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -4121,8 +4121,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/face_smile.jpg",
       "size": [
-       787,
-       1120
+       856,
+       1153
       ],
       "name": "face_smile",
       "tags": [
@@ -4136,8 +4136,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/raise_hand.jpg",
       "size": [
-       443,
-       1107
+       535,
+       1144
       ],
       "name": "raise_hand",
       "tags": [
@@ -4151,8 +4151,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/surprise.jpg",
       "size": [
-       357,
-       1117
+       497,
+       1144
       ],
       "name": "surprise",
       "tags": [
@@ -4167,8 +4167,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/think.jpg",
       "size": [
-       364,
-       1103
+       494,
+       1140
       ],
       "name": "think",
       "tags": [
@@ -4183,8 +4183,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/wave.jpg",
       "size": [
-       445,
-       1102
+       534,
+       1141
       ],
       "name": "wave",
       "tags": [
@@ -4199,8 +4199,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/comic/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/comic/malak/write.jpg",
       "size": [
-       400,
-       1103
+       482,
+       1143
       ],
       "name": "write",
       "tags": [
@@ -4216,8 +4216,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/cheer.jpg",
       "size": [
-       698,
-       1095
+       786,
+       1148
       ],
       "name": "cheer",
       "tags": [
@@ -4232,8 +4232,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/clap.jpg",
       "size": [
-       366,
-       1102
+       488,
+       1147
       ],
       "name": "clap",
       "tags": [
@@ -4247,8 +4247,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/explain.jpg",
       "size": [
-       494,
-       1109
+       618,
+       1149
       ],
       "name": "explain",
       "tags": [
@@ -4263,8 +4263,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/face_ah.jpg",
       "size": [
-       793,
-       1105
+       876,
+       1158
       ],
       "name": "face_ah",
       "tags": [
@@ -4279,8 +4279,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/face_eyes_closed.jpg",
       "size": [
-       827,
-       1120
+       876,
+       1158
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -4295,8 +4295,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/face_smile.jpg",
       "size": [
-       794,
-       1114
+       876,
+       1158
       ],
       "name": "face_smile",
       "tags": [
@@ -4310,8 +4310,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/raise_hand.jpg",
       "size": [
-       447,
-       1113
+       530,
+       1144
       ],
       "name": "raise_hand",
       "tags": [
@@ -4325,8 +4325,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/surprise.jpg",
       "size": [
-       365,
-       1117
+       511,
+       1147
       ],
       "name": "surprise",
       "tags": [
@@ -4341,8 +4341,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/think.jpg",
       "size": [
-       368,
-       1106
+       508,
+       1147
       ],
       "name": "think",
       "tags": [
@@ -4357,8 +4357,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/wave.jpg",
       "size": [
-       453,
-       1111
+       495,
+       1146
       ],
       "name": "wave",
       "tags": [
@@ -4373,8 +4373,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/watercolor/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/watercolor/malak/write.jpg",
       "size": [
-       398,
-       1116
+       502,
+       1151
       ],
       "name": "write",
       "tags": [
@@ -4390,8 +4390,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/cheer.jpg",
       "size": [
-       675,
-       1066
+       786,
+       1141
       ],
       "name": "cheer",
       "tags": [
@@ -4406,8 +4406,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/clap.jpg",
       "size": [
-       352,
-       1092
+       508,
+       1145
       ],
       "name": "clap",
       "tags": [
@@ -4421,8 +4421,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/explain.jpg",
       "size": [
-       495,
-       1104
+       644,
+       1138
       ],
       "name": "explain",
       "tags": [
@@ -4437,8 +4437,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/face_ah.jpg",
       "size": [
-       763,
-       1107
+       857,
+       1136
       ],
       "name": "face_ah",
       "tags": [
@@ -4453,8 +4453,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/face_eyes_closed.jpg",
       "size": [
-       807,
-       1119
+       858,
+       1145
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -4469,8 +4469,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/face_smile.jpg",
       "size": [
-       777,
-       1114
+       860,
+       1144
       ],
       "name": "face_smile",
       "tags": [
@@ -4484,8 +4484,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/raise_hand.jpg",
       "size": [
-       452,
-       1103
+       580,
+       1145
       ],
       "name": "raise_hand",
       "tags": [
@@ -4499,8 +4499,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/surprise.jpg",
       "size": [
-       363,
-       1105
+       527,
+       1140
       ],
       "name": "surprise",
       "tags": [
@@ -4515,8 +4515,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/think.jpg",
       "size": [
-       365,
-       1091
+       512,
+       1144
       ],
       "name": "think",
       "tags": [
@@ -4531,8 +4531,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/wave.jpg",
       "size": [
-       460,
-       1095
+       544,
+       1149
       ],
       "name": "wave",
       "tags": [
@@ -4547,8 +4547,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/paper/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/paper/malak/write.jpg",
       "size": [
-       399,
-       1094
+       516,
+       1142
       ],
       "name": "write",
       "tags": [
@@ -4564,8 +4564,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/cheer.jpg",
       "size": [
-       679,
-       1074
+       754,
+       1144
       ],
       "name": "cheer",
       "tags": [
@@ -4580,8 +4580,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/clap.jpg",
       "size": [
-       342,
-       1090
+       513,
+       1149
       ],
       "name": "clap",
       "tags": [
@@ -4595,8 +4595,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/explain.jpg",
       "size": [
-       477,
-       1097
+       609,
+       1145
       ],
       "name": "explain",
       "tags": [
@@ -4611,8 +4611,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/face_ah.jpg",
       "size": [
-       757,
-       1106
+       855,
+       1149
       ],
       "name": "face_ah",
       "tags": [
@@ -4627,8 +4627,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/face_eyes_closed.jpg",
       "size": [
-       777,
-       1093
+       852,
+       1147
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -4643,8 +4643,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/face_smile.jpg",
       "size": [
-       732,
-       1053
+       855,
+       1149
       ],
       "name": "face_smile",
       "tags": [
@@ -4658,8 +4658,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/raise_hand.jpg",
       "size": [
-       441,
-       1095
+       560,
+       1143
       ],
       "name": "raise_hand",
       "tags": [
@@ -4673,8 +4673,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/surprise.jpg",
       "size": [
-       485,
-       1083
+       513,
+       1147
       ],
       "name": "surprise",
       "tags": [
@@ -4689,8 +4689,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/think.jpg",
       "size": [
-       357,
-       1097
+       497,
+       1146
       ],
       "name": "think",
       "tags": [
@@ -4705,8 +4705,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/wave.jpg",
       "size": [
-       443,
-       1100
+       549,
+       1149
       ],
       "name": "wave",
       "tags": [
@@ -4721,8 +4721,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/flat/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/flat/malak/write.jpg",
       "size": [
-       391,
-       1093
+       505,
+       1147
       ],
       "name": "write",
       "tags": [
@@ -4738,8 +4738,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/cheer.jpg",
       "size": [
-       690,
-       1078
+       738,
+       1153
       ],
       "name": "cheer",
       "tags": [
@@ -4754,8 +4754,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/clap.jpg",
       "size": [
-       349,
-       1091
+       515,
+       1152
       ],
       "name": "clap",
       "tags": [
@@ -4769,8 +4769,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/explain.jpg",
       "size": [
-       489,
-       1095
+       610,
+       1150
       ],
       "name": "explain",
       "tags": [
@@ -4785,8 +4785,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/face_ah.jpg",
       "size": [
-       781,
-       1105
+       863,
+       1150
       ],
       "name": "face_ah",
       "tags": [
@@ -4801,8 +4801,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/face_eyes_closed.jpg",
       "size": [
-       817,
-       1118
+       863,
+       1149
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -4817,8 +4817,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/face_smile.jpg",
       "size": [
-       786,
-       1112
+       870,
+       1150
       ],
       "name": "face_smile",
       "tags": [
@@ -4832,8 +4832,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/raise_hand.jpg",
       "size": [
-       458,
-       1097
+       564,
+       1145
       ],
       "name": "raise_hand",
       "tags": [
@@ -4847,8 +4847,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/surprise.jpg",
       "size": [
-       570,
-       1082
+       498,
+       1150
       ],
       "name": "surprise",
       "tags": [
@@ -4863,8 +4863,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/think.jpg",
       "size": [
-       368,
-       1094
+       518,
+       1152
       ],
       "name": "think",
       "tags": [
@@ -4879,8 +4879,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/wave.jpg",
       "size": [
-       465,
-       1094
+       554,
+       1149
       ],
       "name": "wave",
       "tags": [
@@ -4895,8 +4895,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/clay/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/clay/malak/write.jpg",
       "size": [
-       396,
-       1090
+       492,
+       1150
       ],
       "name": "write",
       "tags": [
@@ -4912,8 +4912,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/cheer.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/cheer.jpg",
       "size": [
-       690,
-       1078
+       758,
+       1154
       ],
       "name": "cheer",
       "tags": [
@@ -4928,8 +4928,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/clap.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/clap.jpg",
       "size": [
-       370,
-       1096
+       514,
+       1153
       ],
       "name": "clap",
       "tags": [
@@ -4943,8 +4943,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/explain.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/explain.jpg",
       "size": [
-       501,
-       1103
+       618,
+       1149
       ],
       "name": "explain",
       "tags": [
@@ -4959,8 +4959,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/face_ah.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/face_ah.jpg",
       "size": [
-       788,
-       1109
+       864,
+       1152
       ],
       "name": "face_ah",
       "tags": [
@@ -4975,8 +4975,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/face_eyes_closed.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/face_eyes_closed.jpg",
       "size": [
-       826,
-       1124
+       868,
+       1145
       ],
       "name": "face_eyes_closed",
       "tags": [
@@ -4991,8 +4991,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/face_smile.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/face_smile.jpg",
       "size": [
-       788,
-       1117
+       867,
+       1149
       ],
       "name": "face_smile",
       "tags": [
@@ -5006,8 +5006,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/raise_hand.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/raise_hand.jpg",
       "size": [
-       470,
-       1094
+       592,
+       1150
       ],
       "name": "raise_hand",
       "tags": [
@@ -5021,8 +5021,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/surprise.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/surprise.jpg",
       "size": [
-       565,
-       1094
+       512,
+       1149
       ],
       "name": "surprise",
       "tags": [
@@ -5037,8 +5037,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/think.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/think.jpg",
       "size": [
-       380,
-       1099
+       530,
+       1150
       ],
       "name": "think",
       "tags": [
@@ -5053,8 +5053,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/wave.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/wave.jpg",
       "size": [
-       480,
-       1092
+       515,
+       1149
       ],
       "name": "wave",
       "tags": [
@@ -5069,8 +5069,8 @@
       "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/felt/malak/write.jpg",
       "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/characters/felt/malak/write.jpg",
       "size": [
-       412,
-       1098
+       497,
+       1145
       ],
       "name": "write",
       "tags": [
@@ -5081,53 +5081,7 @@
      }
     ]
    },
-   "mouths": {
-    "eyes_half": {
-     "image": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/mouths/3d/malak/eyes_half.png",
-     "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/mouths/3d/malak/eyes_half.jpg",
-     "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/mouths/3d/malak/eyes_half.jpg",
-     "size": [
-      783,
-      1116
-     ]
-    },
-    "mouth_ee": {
-     "image": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/mouths/3d/malak/mouth_ee.png",
-     "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/mouths/3d/malak/mouth_ee.jpg",
-     "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/mouths/3d/malak/mouth_ee.jpg",
-     "size": [
-      782,
-      1116
-     ]
-    },
-    "mouth_eh": {
-     "image": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/mouths/3d/malak/mouth_eh.png",
-     "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/mouths/3d/malak/mouth_eh.jpg",
-     "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/mouths/3d/malak/mouth_eh.jpg",
-     "size": [
-      782,
-      1116
-     ]
-    },
-    "mouth_m": {
-     "image": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/mouths/3d/malak/mouth_m.png",
-     "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/mouths/3d/malak/mouth_m.jpg",
-     "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/mouths/3d/malak/mouth_m.jpg",
-     "size": [
-      780,
-      1118
-     ]
-    },
-    "mouth_oo": {
-     "image": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/mouths/3d/malak/mouth_oo.png",
-     "original": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/mouths/3d/malak/mouth_oo.jpg",
-     "thumb": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/thumb/mouths/3d/malak/mouth_oo.jpg",
-     "size": [
-      780,
-      1117
-     ]
-    }
-   },
+   "mouths": {},
    "reference_image": "https://raw.githubusercontent.com/ahmadelhendawy1/ai4edutech-asset-library/main/original/characters/3d/malak/wave.jpg",
    "available_styles": [
     "3d",
